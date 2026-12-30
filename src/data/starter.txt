@@ -1,0 +1,23 @@
+# Welcome to Calcpad
+// Click an answer to copy it
+
+# Trip budget
+flight = $420
+hotel = $95 * 4
+food: €45 * 4
+total
+ans in EUR
+
+# Percentages
+15% of 80
+20% off $60
+
+# Units
+26.2 miles in km
+60 km/h * 45 min
+72 F in C
+
+# Dates and places
+today + 24 days
+days until 25 December
+3pm London in New York
